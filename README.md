@@ -8,6 +8,6 @@ The only use of AI I allow myself is VS Code autocompletion and the boilerplate 
 
 ## Summary
 
-| Day | Title |
-| :-: | :---- |
-|  1  | (Dusty Shed)[./01-dusty-shed/README.md] |
+| Day | Title                                   | Stars |
+| :-: | :-------------------------------------- | :---: |
+|  1  | [Dusty Shed](./01-dusty-shed/README.md) |   2   |
