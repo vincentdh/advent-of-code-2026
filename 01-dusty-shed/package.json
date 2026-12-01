@@ -1,8 +1,16 @@
 {
   "name": "01-dusty-shed",
+  "author": {
+    "name": "Vincent D. Handfield"
+  },
   "module": "index.ts",
   "type": "module",
   "private": true,
+  "scripts": {
+    "part1": "bun index.ts --list input.txt",
+    "part2": "bun index.ts --list input.txt --part2",
+    "compile": "bun build --compile index.ts --outfile dist/dusty-shed"
+  },
   "devDependencies": {
     "@types/bun": "latest"
   },

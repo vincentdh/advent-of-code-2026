@@ -2,9 +2,24 @@ import { loadFile } from "./lib/load-file"
 import { createMap } from "./lib/create-map"
 import { asc, desc } from "./lib/id-occurence-sort"
 import { extractIds } from "./lib/extract-ids"
+import {parseArgs} from 'util'
 
-const filePath = Bun.argv[2]
-const part2 = (Bun.argv[3] === "part2")
+const {values} = parseArgs({
+    args: Bun.argv,
+    options: {
+        list: {
+            type: "string"
+        },
+        part2: {
+            type: "boolean"
+        }
+    },
+    strict: true,
+    allowPositionals: true
+})
+
+const filePath = values.list
+const part2 = values.part2
 if (filePath === undefined) {
     console.error('No input file')
     process.exit(1)
