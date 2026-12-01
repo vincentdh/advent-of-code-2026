@@ -20,3 +20,17 @@ A list of 1987 ids and need to find the 3 most common ids...
 Let's read the list with `Bun.file()`, sort it, and add them to a map. If it
 does not exists in the map, I add it with the value 1, other wise, just increment
 the value. Once the map is completed, turn the map in a array and sort by occurence.
+
+### 2026-12-01 10:07 - First try, first fail
+
+Well, it didn't worked as I thougth... Seemed simple, so I *YOLO*ed it... Should have validated with the example FIRST.
+
+Second try... let's break down the problem, build the tests and then try to do the code!
+
+### 2026-12-01 11:19 - Unit tests and e2e test sucessfull
+
+I've splitted everything, wrote tests, and I have the right result.
+
+Running my script with the real id lsit gave me a new result and ... Success!
+
+Collected a gold start! ... now part 2 ...
