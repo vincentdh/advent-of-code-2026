@@ -34,3 +34,21 @@ I've splitted everything, wrote tests, and I have the right result.
 Running my script with the real id lsit gave me a new result and ... Success!
 
 Collected a gold start! ... now part 2 ...
+
+### 2026-12-01 11:25 - Part 2
+
+Part 2 is asking to identify the 3 least common ids... I'll rename my `reverse-id-occurence-sort`
+to `id-occurence-sort` and export `ascendent` and `descendent`. Let's re-write the
+tests first! ;)
+
+### 2026-12-01 11:33 - Done!
+
+This time it went as planed!
+
+Just add `part2` and you'll get the anwser!
+
+```shell
+#> bun index.ts input.txt part2
+Answer is: 93999312
+Merry christmas!
+```
