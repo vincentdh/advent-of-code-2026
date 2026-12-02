@@ -1,0 +1,39 @@
+# Day 2: Fulminating Farmland
+
+Full text: [https://adventofcode.com/2026/day/2](https://adventofcode.com/2026/day/2)
+
+## How to run it
+
+```shell
+# Run tests
+$> bun test
+
+# Run the part 1
+$> bun run part1 --program
+
+# Compile into binary
+$> bun run compile
+
+# Run part 1 from binary
+$> ./dist/dusty-shed --list input.txt
+# Run part 2 from binary
+$> ./dist/dusty-shed --list input.txt --part2
+```
+
+## Devlog
+
+### [2026-12-02 15:20] Starting late today!
+
+Today's puzzle is about looping a repetitive pattern to find how many steps is needed to complete a given sequence...
+
+I'll stick to bun today, but maybe I should try other languages in the next days...
+
+### [2026-12-02 15:20] AI is everywhere...
+
+I just realize that `bun init` automagically create a `CLAUDE.md`... I promise I didn't use Claude yesterday! This time, I'm deleting it!
+
+### [2026-12-02 15:54] Part 1 done!
+
+Replace, loop, cast, check, accumulate and done!
+
+Let's see the part 2...
