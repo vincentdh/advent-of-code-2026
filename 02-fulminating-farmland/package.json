@@ -1,0 +1,15 @@
+{
+  "name": "02-fulminating-farmland",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "part1": "bun run part1.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  }
+}
