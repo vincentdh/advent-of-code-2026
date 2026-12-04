@@ -50,3 +50,25 @@ Even though it's better than checking every position, there is still a better so
 Sure a square in a grid in so simple! But a diamond is still a square! You just need 4 equal sides to get a square ...
 
 Coffee time... Let's look at it later.
+
+### [2026-12-04 11:47] Finish day 3 before doing day 4
+
+I had stuff to do yesterday and didn't get back to part 2 ... but I'll finish it before looking at day 4.
+
+In part 1, we found the corner $P_1$ and loop every possible square size. Instead, we can find the next `#` to get $P_2$. Knowing the position of $P1$ and $P2$, all that left if a bit of math:
+
+```math
+\begin{align*}
+\Delta{x} = P_{2,x} - P_{1,x}, & \qquad & \Delta{y} = P_{2,y} - P_{1,y}, \\
+P_{3,x} = P_{1,x} - \Delta{y}, &        & P_{4,y} = P_{1,y} + \Delta{x}, \\
+P_{4,x} = P_{3,x} + \Delta{x}, &        & P_{4,y} = P_{3,y} + \Delta{y}
+\end{align*}
+```
+
+You can even validate $P_3$ before calculate and check $P_4$.
+
+Let's implement that.
+
+### [2026-12-04 12:30] Completed!
+
+My maths were a bit wrong, but not by far. If $P_2,x P_1,x<$ the logic +/- for $P_3$ need to be reversed. Then, add a simple validation to make sure it tests only in the grid... and Voila!
