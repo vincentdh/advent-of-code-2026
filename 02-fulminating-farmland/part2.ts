@@ -11,16 +11,6 @@ const { values } = parseArgs({
   allowPositionals: true
 })
 
-function findFarthestWaypointFrom(program: string, from: number): number {
-  for (let i = 0; i < 5; i++) {
-    const farthest = (5 + 3 - i) % 5
-    if (program.indexOf(farthest.toString()) !== -1) {
-      return farthest;
-    }
-  }
-  return -1;
-}
-
 function numerizeWaypoints(program: string): string {
   return program.trim()
     .replaceAll('r', '0')
